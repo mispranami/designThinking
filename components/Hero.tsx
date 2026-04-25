@@ -39,7 +39,7 @@ const Hero = () => {
               className="uppercase tracking-[0.2em] text-xs md:text-sm text-center text-blue-100 px-4 py-1 rounded-full
               bg-blue-100/5 backdrop-blur-sm border border-blue-100/10 hover:border-blue-100/20 transition-all duration-300"
             >
-              Full Stack Developer & Robotics Club President
+              Design Thinking Thought Leader & Innovation Architect
             </p>
           </div>
 
@@ -48,7 +48,7 @@ const Hero = () => {
           {/* Main heading */}
           <div className="mb-4">
             <TextGenerateEffect
-              words="Building Intelligent Solutions through Code and Innovation"
+              words="Reimagining Innovation Through Human-Centered Design Thinking"
               className="text-center text-[32px] sm:text-[40px] md:text-5xl lg:text-6xl font-bold
                 bg-clip-text text-transparent bg-gradient-to-r from-white to-gray-200"
             />
@@ -62,31 +62,31 @@ const Hero = () => {
             I&apos;m
             <span className="text-xl md:text-2xl font-semibold text-blue-300">
               {" "}
-              Onkar Mendhapurkar,{" "}
+              Dr. Alexandra Chen,{" "}
             </span>
-            a Computer Science student at Symbiosis Institute of Technology.
-            Passionate about creating innovative solutions through code and
-            robotics. Currently leading Rotonity, SIT&apos;s Robotics &
-            Automation Club.
+            Director of the Design Thinking Lab at Stanford GSB. I transform
+            how organizations innovate by embedding human-centered design
+            principles into their DNA. Mentor to 200+ entrepreneurs and advisor
+            to Fortune 500 companies.
           </p>
 
           {/* Achievement stats */}
           <div className="flex flex-wrap justify-center gap-6 md:gap-12 mt-8">
             <div className="text-center">
-              <p className="text-2xl md:text-3xl font-bold text-blue-100">5+</p>
-              <p className="text-sm text-gray-400">Workshops Conducted</p>
+              <p className="text-2xl md:text-3xl font-bold text-blue-100">25+</p>
+              <p className="text-sm text-gray-400">Peer-Reviewed Publications</p>
             </div>
             <div className="text-center">
               <p className="text-2xl md:text-3xl font-bold text-purple-100">
                 200+
               </p>
-              <p className="text-sm text-gray-400">STEM Students Taught</p>
+              <p className="text-sm text-gray-400">Startups Mentored</p>
             </div>
             <div className="text-center">
               <p className="text-2xl md:text-3xl font-bold text-blue-100">
-                10+
+                $50M+
               </p>
-              <p className="text-sm text-gray-400">Projects Completed</p>
+              <p className="text-sm text-gray-400">Funding Facilitated</p>
             </div>
           </div>
 
@@ -94,7 +94,7 @@ const Hero = () => {
           <div className="flex items-center gap-4">
             <a href="#projects">
               <MagicButton
-                title="Explore My Projects"
+                title="Explore My Research"
                 icon={<FaLocationArrow />}
                 position="right"
               />

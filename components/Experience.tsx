@@ -7,7 +7,7 @@ const Experience = () => {
     <section id="experience" className="container mx-auto px-4 py-20">
       <div className="flex flex-col items-center mb-16">
         <h1 className="text-4xl md:text-5xl font-bold text-center">
-          My <span className="text-purple">work experience</span>
+          Leadership & <span className="text-purple">Impact</span>
         </h1>
       </div>
 

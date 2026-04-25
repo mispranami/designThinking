@@ -16,16 +16,14 @@ const Footer: React.FC = () => {
 
       <div className="flex flex-col items-center">
         <h1 className="heading lg:max-w-[50vw] text-center">
-          Ready to elevate <span className="text-purple">your</span> projects
-          with innovative solutions?
+          Ready to transform <span className="text-purple">your organization's</span> innovation strategy?
         </h1>
         <p className="text-white-200 md:mt-10 my-5 text-center">
-          Let’s collaborate to bring cutting-edge technology to your vision.
-          Feel free to reach out!
+          Let's explore how design thinking can unlock breakthrough innovation. I'm available for speaking engagements, consulting, and collaboration.
         </p>
-        <a href="mailto:onkar69483@gmail.com">
+        <a href="mailto:alexandra.chen@stanford.edu">
           <MagicButton
-            title="Let's connect"
+            title="Get in Touch"
             icon={<FaLocationArrow />}
             position="right"
           />
@@ -34,7 +32,7 @@ const Footer: React.FC = () => {
 
       <div className="flex mt-16 md:flex-row flex-col justify-between items-center">
         <p className="md:text-base text-sm md:font-normal font-light">
-          © 2024 Onkar Mendhapurkar
+          © 2024 Dr. Alexandra Chen | Stanford Graduate School of Business
         </p>
 
         <div className="flex items-center md:gap-3 gap-6">

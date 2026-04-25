@@ -6,42 +6,42 @@ import { InfiniteMovingCards } from "./ui/InfiniteCards";
 
 const education = [
   {
-    name: "Symbiosis Institute of Technology",
-    title: "2022 - 2026",
+    name: "Stanford University",
+    title: "2020 - Present",
     image: "/SIT.png",
     quote: (
       <div className="flex flex-col gap-1">
         <h3 className="font-bold text-base text-purple">
-          B.Tech Computer Science
+          Ph.D. in Organizational Innovation
         </h3>
-        <p className="text-sm">GPA: 8.4</p>
-        <p className="text-xs text-gray-400">Pune, India</p>
+        <p className="text-sm">Dissertation: Design Thinking at Scale</p>
+        <p className="text-xs text-gray-400">Stanford, California</p>
       </div>
     ),
   },
   {
-    name: "Arham Junior College",
-    title: "2020 – 2022",
+    name: "MIT Sloan School of Management",
+    title: "2015 – 2017",
     image: "/arham.png",
     quote: (
       <div className="flex flex-col gap-1">
         <h3 className="font-bold text-base text-purple">
-          Pre-University Education
+          Master of Business Administration
         </h3>
-        <p className="text-sm">Grade: 80%</p>
-        <p className="text-xs text-gray-400">Pune, India</p>
+        <p className="text-sm">Concentration: Innovation & Entrepreneurship</p>
+        <p className="text-xs text-gray-400">Cambridge, Massachusetts</p>
       </div>
     ),
   },
   {
-    name: "Hume McHenry School",
-    title: "2009 – 2020",
+    name: "University of California, Berkeley",
+    title: "2011 – 2015",
     image: "/hume.jpg",
     quote: (
       <div className="flex flex-col gap-1">
-        <h3 className="font-bold text-base text-purple">Secondary Education</h3>
-        <p className="text-sm">Grade: 89.33%</p>
-        <p className="text-xs text-gray-400">Pune, India</p>
+        <h3 className="font-bold text-base text-purple">Bachelor of Science</h3>
+        <p className="text-sm">Psychology & Business Administration</p>
+        <p className="text-xs text-gray-400">Berkeley, California</p>
       </div>
     ),
   },
@@ -51,8 +51,8 @@ const Education = () => {
   return (
     <section id="education" className="py-20">
       <h1 className="heading">
-        My Academic
-        <span className="text-purple"> Journey</span>
+        Academic
+        <span className="text-purple"> Credentials</span>
       </h1>
 
       <div className="flex flex-col items-center max-lg:mt-10">

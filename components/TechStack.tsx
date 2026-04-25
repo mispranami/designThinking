@@ -26,15 +26,9 @@ const TechStack = () => {
     <section className="pb-20 px-4" id="tech-stack">
       <div className="max-w-6xl mx-auto">
         <div className="flex items-center justify-center gap-2 mb-16">
-          <img
-            src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif"
-            width="35"
-            height="35"
-            alt="Tech stack icon"
-            className="object-contain"
-          />
+          <span className="text-4xl">🎯</span>
           <h2 className="text-3xl md:text-4xl font-bold text-center">
-            Technologies That I Know 👨🏻‍💻
+            Areas of Expertise & Research
           </h2>
         </div>
 
@@ -45,51 +39,75 @@ const TechStack = () => {
           whileInView="visible"
           viewport={{ once: true, margin: "-100px" }}
         >
-          {/* Programming & Web Development */}
+          {/* Core Research Areas */}
           <motion.div variants={itemVariants} className="space-y-4">
             <h3 className="text-xl font-semibold text-purple-500 mb-6 text-center">
-              🖥️ Programming & Web Development
+              🔬 Core Research Areas
             </h3>
-            <div className="flex justify-center">
-              <div className="w-[900px] max-w-full">
-                <img
-                  src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,nodejs,bootstrap,tailwind,react,nextjs,svelte,express,materialui&perline=15"
-                  alt="Programming and Web Development Skills"
-                  className="w-full h-auto"
-                />
-              </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              {[
+                "Design Thinking Methodology",
+                "Organizational Innovation",
+                "Human-Centered Design",
+                "Innovation Ecosystems",
+                "Entrepreneurship & Startups",
+                "Change Management",
+              ].map((area, idx) => (
+                <div
+                  key={idx}
+                  className="p-4 rounded-lg bg-gradient-to-r from-purple-900/20 to-blue-900/20 border border-purple-500/30 hover:border-purple-500/60 transition-all"
+                >
+                  <p className="text-white text-center font-medium">{area}</p>
+                </div>
+              ))}
             </div>
           </motion.div>
 
-          {/* Databases & Development Tools */}
+          {/* Methodologies & Frameworks */}
           <motion.div variants={itemVariants} className="space-y-4">
             <h3 className="text-xl font-semibold text-purple-500 mb-6 text-center">
-              🗄️ Databases & Development Tools
+              📊 Methodologies & Frameworks
             </h3>
-            <div className="flex justify-center">
-              <div className="w-[600px] max-w-full">
-                <img
-                  src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,prisma,firebase,git,github,postman,vercel,vite&perline=10"
-                  alt="Databases and Development Tools"
-                  className="w-full h-auto"
-                />
-              </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              {[
+                "Qualitative Research Methods",
+                "Quantitative Analysis",
+                "Ethnographic Studies",
+                "Case Study Research",
+                "Action Research",
+                "Mixed Methods Approach",
+              ].map((method, idx) => (
+                <div
+                  key={idx}
+                  className="p-4 rounded-lg bg-gradient-to-r from-blue-900/20 to-cyan-900/20 border border-blue-500/30 hover:border-blue-500/60 transition-all"
+                >
+                  <p className="text-white text-center font-medium">{method}</p>
+                </div>
+              ))}
             </div>
           </motion.div>
 
-          {/* Operating Systems & Hardware */}
+          {/* Industry Sectors */}
           <motion.div variants={itemVariants} className="space-y-4">
             <h3 className="text-xl font-semibold text-purple-500 mb-6 text-center">
-              🔧 Operating Systems & Other Tools
+              🌍 Industry Sectors & Applications
             </h3>
-            <div className="flex justify-center">
-              <div className="w-[480px] max-w-full">
-                <img
-                  src="https://skillicons.dev/icons?i=linux,mint,ubuntu,bash,arduino,raspberrypi,md,latex&perline=8"
-                  alt="Operating Systems and Hardware"
-                  className="w-full h-auto"
-                />
-              </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              {[
+                "Healthcare & Life Sciences",
+                "Technology & Software",
+                "Financial Services",
+                "Education & Learning",
+                "Sustainability & Social Impact",
+                "Manufacturing & Operations",
+              ].map((sector, idx) => (
+                <div
+                  key={idx}
+                  className="p-4 rounded-lg bg-gradient-to-r from-emerald-900/20 to-teal-900/20 border border-emerald-500/30 hover:border-emerald-500/60 transition-all"
+                >
+                  <p className="text-white text-center font-medium">{sector}</p>
+                </div>
+              ))}
             </div>
           </motion.div>
         </motion.div>
